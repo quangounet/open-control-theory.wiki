@@ -9,11 +9,14 @@ Python is a very powerful and widely-used programming language. We shall use Pyt
 ## Ubuntu
 
 ## Mac
-- Install Canopy Python for Mac. Download and follow instructions from https://www.enthought.com/products/canopy/
+- Python should be installed by default in recent versions of Mac OS
 - 
 
 ## Windows
-
+- Install Python 2.X.X by following the instructions from https://www.python.org/downloads/ (if you have Python 3.X.X already installed on your computer, it should be fine)
+- Open the Command Prompt as Administrator
+- Change directory to C:\Python27
+- Upgrade pip `python -m pip install -U pip`
 
 # Installing python-control
 ## Ubuntu
