@@ -33,11 +33,13 @@ Python is a very powerful and widely-used programming language. We shall use Pyt
 - In the terminal, type `ipython`
 
 # Test
-Try typing this in the ipython command prompt
+Copy-paste this into the ipython command prompt
 ```python
 from numpy import *
 from pylab import * 
 from control.matlab import *   
 ion()
+sys = tf([1,0],[1,2,5])
+rvect, kvect = rlocus(sys, klist = arange(0,10,0.001))
 ```
 
