@@ -8,9 +8,8 @@ Python is a very powerful and widely-used programming language. We shall use Pyt
 # Installation
 
 ## Mac
-
 - Python should be installed by default in recent versions of Mac OS
-- 
+- Toto
 
 ## Windows
 - Install Python 2.X.X by following the instructions from https://www.python.org/downloads/ (if you have Python 3.X.X already installed on your computer, it should be fine)
