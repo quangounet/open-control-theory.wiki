@@ -47,3 +47,4 @@ If you see errors such as `unknown locale: UTF-8`, then exit ipython, copy-paste
 export LC_ALL=en_US.UTF-8
 export LANG=en_US.UTF-8
 ```
+For other errors, try troubleshooting using Google first, and then consider sending me an email.
