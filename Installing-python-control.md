@@ -42,7 +42,7 @@ ion()
 sys = tf([1,0],[1,2,5])
 rvect, kvect = rlocus(sys, klist = arange(0,10,0.001))
 ```
-If you see errors like this `Blabla`, then exit Ipython, copy-paste the following in your terminal, and run Ipython again.
+If you see errors such as `unknown locale: UTF-8`, then exit ipython, copy-paste the following in your terminal, and run ipython again.
 ```
 export LC_ALL=en_US.UTF-8
 export LANG=en_US.UTF-8
