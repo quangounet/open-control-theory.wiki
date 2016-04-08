@@ -2,7 +2,6 @@ Python is a very powerful and widely-used programming language. We shall use Pyt
 
 # Required software
 - python
-- matplotlib (for graphics)
 - python-control (for control theory)
 
 # Installation
