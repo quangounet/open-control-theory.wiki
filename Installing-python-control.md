@@ -1,4 +1,4 @@
-Python is a very powerful and widely-used programming language. We shall use Python (more precisely, a Python package called python-control) to compute time and frequency responses. However, Python can be used in far more applications, from mathematical calculations, to physics simulations, to robot control. I sincerely encourage you to learn Python, as it will be very useful for your future engineering career.
+Python is a very powerful and widely-used programming language. We shall use Python (more precisely, a Python package called python-control) to compute time and frequency responses. Besides control theory, Python can be used in far more applications, from mathematical calculations, to physics simulations, to physical robot control. I sincerely encourage you to learn Python, as it will be very useful for your future engineering career.
 
 # Required software
 - python, see https://www.python.org/
