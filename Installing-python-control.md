@@ -32,3 +32,9 @@ Python is a very powerful and widely-used programming language. We shall use Pyt
 - Open a terminal
 - In the terminal, type `ipython`
 
+# Test
+Try typing this in the ipython command prompt
+<pre>
+Bla
+</pre>
+
