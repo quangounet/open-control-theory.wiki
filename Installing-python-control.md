@@ -34,7 +34,10 @@ Python is a very powerful and widely-used programming language. We shall use Pyt
 
 # Test
 Try typing this in the ipython command prompt
-<pre>
-Bla
-</pre>
+```python
+from numpy import *
+from pylab import * 
+from control.matlab import *   
+ion()
+```
 
