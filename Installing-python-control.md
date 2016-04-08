@@ -7,8 +7,9 @@ Python is a very powerful and widely-used programming language. We shall use Pyt
 # Installation
 
 ## Mac
-- Python should be installed by default in recent versions of Mac OS
-- Toto
+- Install the Anaconda distribution of Python 2.7 : https://www.continuum.io/downloads
+- Open a terminal
+- In the terminal, type `pip install control`
 
 ## Windows
 - Install the Anaconda distribution of Python 2.7 : https://www.continuum.io/downloads
@@ -17,4 +18,17 @@ Python is a very powerful and widely-used programming language. We shall use Pyt
 
 ## Linux
 - If you are smart enough to use Linux, you don't need instructions to install python-control ;)
+
+# Running Python
+## Mac
+- Open a terminal
+- In the terminal, type `ipython`
+
+## Windows
+- Open Anaconda Prompt (from Start Menu)
+- In the Anaconda Prompt, type `ipython`
+
+## Linux
+- Open a terminal
+- In the terminal, type `ipython`
 
