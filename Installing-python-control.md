@@ -14,6 +14,6 @@ Python is a very powerful and widely-used programming language. We shall use Pyt
 - Install the Anaconda distribution of Python 2.7 : https://www.continuum.io/downloads
 - Toto
 
-## Ubuntu
-- If you are smart enough to use Ubuntu, you don't need instructions to install python-control ;)
+## Linux
+- If you are smart enough to use Linux, you don't need instructions to install python-control ;)
 
