@@ -6,7 +6,9 @@ Python is a very powerful and widely-used programming language. We shall use Pyt
 - python-control (for control theory)
 
 # Installation
+
 ## Mac
+
 - Python should be installed by default in recent versions of Mac OS
 - 
 
