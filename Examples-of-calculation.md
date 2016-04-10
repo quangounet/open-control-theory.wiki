@@ -24,8 +24,8 @@ polyroots(Q) # Find the roots of Q
 sys = tf([1,0],[1,2,5]) # Define a system with transfer function
                         # C/R = s/(s^2+2s+5)
                         # Note the usual order of the coefficients
-rvect, kvect = rlocus(sys, klist = arange(0,10,0.001)) # Plot the root locus
-                        # for K=0 to K=10 with 0.001 increment
+rlocus(sys, klist = arange(0,10,0.001)) # Plot the root locus
+                                        # for K=0 to K=10 with 0.001 increment
 
 
 
