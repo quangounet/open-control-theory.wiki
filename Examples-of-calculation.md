@@ -19,14 +19,18 @@ Q = polyder(P) # Compute Q = P'
 polyroots(Q) # Find the roots of Q
 ```
 
-## Root locus
+## Root locus and Bode plot
 ```python
 sys = tf([1,0],[1,2,5]) # Define a system with transfer function
                         # C/R = s/(s^2+2s+5)
                         # Note the usual order of the coefficients
 rlocus(sys, klist = arange(0,10,0.001)) # Plot the root locus of the system
                                         # for K=0 to K=10 with 0.001 increment
-
-
+```
 
 ## Bode plot
+```python
+sys = tf([1,0],[1,2,5]) # Same system as above
+freq = logspace(-5,5,500) # Define the range of omega between 1e-5 and 1e5 and 500 sample points
+bode(sys,freq,dB=True,deg=False) # Plot the Bode plots of the system
+```
