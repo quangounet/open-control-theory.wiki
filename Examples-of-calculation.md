@@ -16,7 +16,7 @@ Tv = arange(0,10,0.1) # Define simulation window between t=0 and t=10 with 0.1 i
 Cstep,_ = step(sys, T=Tv) # Compute step response
 plot(Tv,Cstep) # Sketch the step response
 ```
-- For other types of inputs (ramp, parabola, sinusoids,...) one needs to define explicitly the input data
+- For other types of input (ramp, parabola, sine waves,...), one needs to define explicitly the input data
 ```python
 Rramp = Tv # Unit ramp input
 Rparabola = [t*t for t in Tv] # Unit parabola input
