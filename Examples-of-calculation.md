@@ -26,6 +26,7 @@ sys = tf([1,0],[1,2,5]) # Define a system with transfer function
                         # Note the usual order of the coefficients
 rlocus(sys, klist = arange(0,10,0.001)) # Plot the root locus of the system
                                         # for K=0 to K=10 with 0.001 increment
-freq = logspace(-5,5,500) # Define the range of omega between 1e-5 and 1e5 and 500 sample points
+freq = logspace(-5,5,500) # Define the range of omega 
+                          # between 1e-5 and 1e5 and 500 sample points
 bode(sys,freq,dB=True,deg=False) # Plot the Bode plots of the system
 ```
