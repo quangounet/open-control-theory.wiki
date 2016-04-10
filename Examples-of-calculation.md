@@ -15,6 +15,9 @@ P = [3,3,1,4] # Define a polynomial P = 3 + 3x + x^2 + 4x^3
 polyval(P,4) # Evaluate P(4)
 polyval(P,2+3j) # Evaluate P(2+3j)
 polyroots(P) # Find the roots of P
+Q = polyder(P) # Compute Q = P'
+polyroots(P) # Find the roots of Q
+
 ```
 
 ## Root locus
