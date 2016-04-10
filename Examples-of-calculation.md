@@ -29,7 +29,7 @@ s3 = 0.91929492
 sys = tf(N.coeffs,D.coeffs) # Define a system with open-loop transfer function N/D
 # sys = tf([1,0.5], [1,5,31,55,100]) # Enter the coefficients directly
 rlocus(sys, klist = arange(0,200,0.01)) # Plot the root locus of the closed-loop system
-                                        # for K=0 to K=1000 with 0.01 increment
+                                        # for K=0 to K=200 with 0.01 increment
 freq = logspace(-5,5,500) # Define the range of omega 
                           # between 1e-5 and 1e5 and 500 sample points
 bode(sys,freq,dB=True,deg=False) # Plot the Bode plots of the system
