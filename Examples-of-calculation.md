@@ -16,8 +16,7 @@ polyval(P,4) # Evaluate P(4)
 polyval(P,2+3j) # Evaluate P(2+3j)
 polyroots(P) # Find the roots of P
 Q = polyder(P) # Compute Q = P'
-polyroots(P) # Find the roots of Q
-
+polyroots(Q) # Find the roots of Q
 ```
 
 ## Root locus
