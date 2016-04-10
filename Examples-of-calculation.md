@@ -16,6 +16,12 @@ Tv = arange(0,10,0.1) # Define simulation window between t=0 and t=10 with 0.1 i
 Cstep,_ = step(sys, T=Tv) # Compute step response
 plot(Tv,Cstep) # Sketch the step response
 ```
+- Step response (unstable system)
+```python
+sys2 = tf([2],[1,-2,2]) # Define a system with transfer function C/R = 2/(s^2-2s+2)
+Cstep2,_ = step(sys2, T=Tv) # Compute step response
+plot(Tv,Cstep2) # Sketch the step response
+```
 - For other types of input (ramp, parabola, sine waves,...), one needs to define explicitly the input data
 ```python
 Rramp = Tv # Unit ramp input
