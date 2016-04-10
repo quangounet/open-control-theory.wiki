@@ -12,7 +12,7 @@ ion() # display graphics automatically
 - Step response
 ```python
 sys = tf([2],[1,2,2]) # Define a system with TF: 2/(s^2+2s+2)
-Tv = arange(0,10,0.1)
+Tv = arange(0,10,0.1) # Simulation window between t=0 and t=10s with 0.1 increment
 Cstep,_ = step(sys, T=Tv) # Compute step response
 plot(Tv,Cstep) # Sketch the step response
 ```
