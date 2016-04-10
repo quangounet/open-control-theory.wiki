@@ -9,10 +9,11 @@ ion() # display graphics automatically
 ```
 ## Polynomials
 ```python
+from numpy.polynomial.polynomial import polyroots # import polyroots function
 P = [3,3,1,4] # Define a polynomial P = 3 + 3x + x^2 + 4x^3 
               # (note the unusual order of the coefficients)
 polyval(P,4) # Evaluate P(4)
-polyval(P,2) # Evaluate P(2)
+polyval(P,2+3j) # Evaluate P(2+3j)
 polynomial.polynomial.polyroots(P) # Find the roots of P
 ```
 
