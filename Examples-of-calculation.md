@@ -13,7 +13,7 @@ P = [3,3,1,4] # Define a polynomial P = 3 + 3x + x^2 + 4x^3
               # (note the unusual order of the coefficients)
 polyval(P,4) # Evaluate P(4)
 polyval(P,2) # Evaluate P(2)
-numpy.polynomial.polynomial.polyroots(P) # Find the roots of P
+polynomial.polynomial.polyroots(P) # Find the roots of P
 ```
 
 ## Root locus
