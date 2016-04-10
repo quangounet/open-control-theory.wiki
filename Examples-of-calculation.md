@@ -26,11 +26,10 @@ s3 = 0.91929492
 
 ## Root locus and Bode plot
 ```python
-sys = tf([1,0],[1,2,5]) # Define a system with transfer function
-                        # C/R = s/(s^2+2s+5)
-                        # Note the usual order of the coefficients
-rlocus(sys, klist = arange(0,10,0.001)) # Plot the root locus of the system
-                                        # for K=0 to K=10 with 0.001 increment
+sys = tf(N.coeffs,D.coeffs) # Define a system with open-loop transfer function N/D
+sys = tf([1,0.5], [1,5,31,55,100]) # Same but 
+rlocus(sys, klist = arange(0,200,0.01)) # Plot the root locus of the closed-loop system
+                                        # for K=0 to K=1000 with 0.01 increment
 freq = logspace(-5,5,500) # Define the range of omega 
                           # between 1e-5 and 1e5 and 500 sample points
 bode(sys,freq,dB=True,deg=False) # Plot the Bode plots of the system
