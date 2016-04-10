@@ -32,17 +32,17 @@ Tv = arange(0,10,0.1)
 Cstep,_ = step(sys, T=Tv) # Compute step response
 plot(Tv,Cstep) # Sketch the step response
 ```
-- For other types of inputs (ramp, sinusoids,...) one needs to define explicitly the input data
+- For other types of inputs (ramp, parabola, sinusoids,...) one needs to define explicitly the input data
 ```python
-Rramp = Tv
-Rparabola = [t*t for t in Tv]
-Rsine = [sin(t) for t in Tv]
+Rramp = Tv # Unit ramp input
+Rparabola = [t*t for t in Tv] # Unit parabola input
+Rsine = [sin(t) for t in Tv] # Sine input
 _,Cramp,_  = forced_response(sys, T=Tv, U=Rramp) # Compute ramp response
 _,Cparabola,_  = forced_response(sys, T=Tv, U=Rparabola) # Compute parabola response
 _,Csine,_  = forced_response(sys, T=Tv, U=Rsine) # Compute sine response
-plot(Tv,Rramp,Tv,Cramp)
-plot(Tv,Rparabola,Tv,Cparabola)
-plot(Tv,Rsine,Tv,Csine)
+plot(Tv,Rramp,Tv,Cramp) # Plot ramp response
+plot(Tv,Rparabola,Tv,Cparabola) # Plot parabola response
+plot(Tv,Rsine,Tv,Csine) # Plot sine response
 ```
 
 ## Root locus and Bode plots
