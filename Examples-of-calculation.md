@@ -9,14 +9,15 @@ ion() # display graphics automatically
 ```
 ## Polynomials
 ```python
-from numpy.polynomial.polynomial import polyroots # import polyroots function
-P = [3,3,1,4] # Define a polynomial P = 3 + 3x + x^2 + 4x^3 
-              # (note the unusual order of the coefficients)
-polyval(P,4) # Evaluate P(4)
-polyval(P,2+3j) # Evaluate P(2+3j)
-polyroots(P) # Find the roots of P
-Q = polyder(P) # Compute Q = P'
-polyroots(Q) # Find the roots of Q
+D1 = poly1d([1,2,5]) # Define a polynomial D1 = s^2+2s+5 
+D2 = poly1d([1,3,20]) # Define a polynomial D2 = s^2+3s+20
+D = D1*D2 # Define a polynomial D = (s^2+2s+5)(s^2+3s+20)
+N = poly1d([1,0.5]) # Define a polynomial N = s+0.5 
+D(4) # Evaluate D(4)
+D(2+3j) # Evaluate D(2+3j)
+D.r # Find the roots of D
+R = D*N.deriv()-N*D.deriv()
+R.r # Find the roots of R
 ```
 
 ## Root locus and Bode plot
