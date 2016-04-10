@@ -8,22 +8,6 @@ from control import * # package for control theory calculations
 from control.matlab import * # package for control theory calculations
 ion() # display graphics automatically
 ```
-## Polynomials
-```python
-D1 = poly1d([1,2,5]) # Define a polynomial D1 = s^2+2s+5 
-D2 = poly1d([1,3,20]) # Define a polynomial D2 = s^2+3s+20
-D = D1*D2 # Define a polynomial D = (s^2+2s+5)(s^2+3s+20)
-N = poly1d([1,0.5]) # Define a polynomial N = s+0.5 
-D.r # Find the roots of D
-P = D*N.deriv()-N*D.deriv()
-P.r # Find the roots of P
-s1 = -1.29900707+3.10442853j
-s2 = -2.32128078
-s3 = 0.91929492
--D(s1)/N(s1)
--D(s2)/N(s2)
--D(s3)/N(s3)
-```
 ## Time responses
 - Step response
 ```python
@@ -43,6 +27,23 @@ _,Csine,_  = forced_response(sys, T=Tv, U=Rsine) # Compute sine response
 plot(Tv,Rramp,Tv,Cramp) # Plot ramp response
 plot(Tv,Rparabola,Tv,Cparabola) # Plot parabola response
 plot(Tv,Rsine,Tv,Csine) # Plot sine response
+```
+
+## Polynomials
+```python
+D1 = poly1d([1,2,5]) # Define a polynomial D1 = s^2+2s+5 
+D2 = poly1d([1,3,20]) # Define a polynomial D2 = s^2+3s+20
+D = D1*D2 # Define a polynomial D = (s^2+2s+5)(s^2+3s+20)
+N = poly1d([1,0.5]) # Define a polynomial N = s+0.5 
+D.r # Find the roots of D
+P = D*N.deriv()-N*D.deriv()
+P.r # Find the roots of P
+s1 = -1.29900707+3.10442853j
+s2 = -2.32128078
+s3 = 0.91929492
+-D(s1)/N(s1)
+-D(s2)/N(s2)
+-D(s3)/N(s3)
 ```
 
 ## Root locus and Bode plots
