@@ -1,16 +1,20 @@
 ## Loading basic packages
 - Start ipython (see https://github.com/quangounet/open-control-theory/wiki/Installing-python-control)
-- Copy-paste
+- Copy-paste the following into the ipython command line:
 ```python
 from numpy import * # package for numerical calculations
 from pylab import * # package for graphics
 from control.matlab import * # package for control theory calculations
 ion() # display graphics automatically
 ```
-
-## Evaluating polynomials
-
-## Roots of polynomials
+## Polynomials
+```python
+from numpy.polynomial.polynomial import * # package for polynomial calculations
+P = [3,3,1,4] # Define a polynomial P = 3 + 3x + x^2 + 4x^3 (note the order of the coefficients)
+polyval(P,4) # Evaluate P(4)
+polyval(P,2) # Evaluate P(2)
+polyroots(P) # Find the roots of P
+```
 
 ## Root locus
 
