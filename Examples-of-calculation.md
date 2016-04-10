@@ -1,4 +1,4 @@
-## Loading basic packages
+## Loading required packages
 - Start ipython (see https://github.com/quangounet/open-control-theory/wiki/Installing-python-control)
 - Copy-paste the following into the ipython command line:
 ```python
