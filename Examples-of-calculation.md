@@ -29,8 +29,7 @@ s3 = 0.91929492
 sys = tf(N.coeffs,D.coeffs) # Define a system with open-loop transfer function N/D
 # sys = tf([1,0.5], [1,5,31,55,100]) # Enter the coefficients directly
 rlocus(sys, klist = arange(0,200,0.01)) # Sketch the root locus of the closed-loop system
-                                        # for K=0 to K=200 with 0.01 increment
-
+                                        # with gain K=0 to K=200 with 0.01 increment
 bode(sys,logspace(-5,5,500),dB=True,deg=False) # Sketch the Bode plots of the open-loop system
                                         # for omega between 1e-5 and 1e5 and 500 sample points
 ```
