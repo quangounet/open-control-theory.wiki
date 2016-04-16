@@ -1,2 +1,3 @@
 - Homework on relationship between crossing of imaginary axis and Routh-Hurwitz
-- Remark on second-order terms that are factorizable
+- Remark on second-order terms that are factorizable (Bode plots)
+- In presentation of Bode plots, detail "simple functions" separately and give more examples
