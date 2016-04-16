@@ -1,0 +1,2 @@
+- Homework on relationship between crossing of imaginary axis and Routh-Hurwitz
+- Remark on second-order terms that are factorizable
