@@ -13,5 +13,5 @@ Table of contents
 
 #. `Installing Python and Python-control <Installing-Python-Control>`_
 #. `Basic calculations in Python <Basic-calculations>`_
-#. `Time response <Time response>`_
-#. `Root locus and Bode plots <Root locus and Bode plots>`_
+#. `Time response <Time-response>`_
+#. `Root locus and Bode plots <Root-locus-and-Bode-plots>`_
