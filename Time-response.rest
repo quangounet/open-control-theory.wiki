@@ -57,8 +57,6 @@ to define explicitly the input vectors.
    plot(Tv, Rsine, "b--", Tv, Csine, "b") # Plot sine input and response in blue 
    axis([0, 6, -5, 20]) # Restricts the plot to t = [0, 6]
 
-   
-.. figure:: ../figures/control/other_responses.png
-   :width: 70%
-   :alt: Response to other type of inputs
-   :align: center
+
+.. image:: https://raw.githubusercontent.com/quangounet/open-control-theory/master/wiki-images/other_responses.png
+
