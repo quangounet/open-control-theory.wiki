@@ -1,0 +1,49 @@
+Before starting, make sure to `load the required packages
+<control_install.html#loading-required-packages>`_.
+
+Root locus
+==========
+
+Type (or copy-paste) the following code into the :code:`ipython`
+command prompt
+
+.. code:: python
+
+   sys = tf([1, 0.5], [1, 5, 31, 55, 100]) # Define a transfer function 
+   rlocus(sys, klist = arange(0, 5000, 0.1)) # Sketch the root locus
+   grid("on")
+   axis("equal")
+
+Note that :code:`rlocus` sketches the root locus of the
+*unity-feedback* system whose forward transfer function is
+:math:`K`:code:`sys` for :math:`K\in[0,5000]` and 0.1 increment.
+
+.. figure:: ../figures/control/unity.png
+   :width: 50%
+   :alt: Unity feedback
+   :align: center
+
+
+The following figure should pop up
+
+.. figure:: ../figures/control/rl.png
+   :width: 70%
+   :alt: Root locus
+   :align: center
+
+					    
+Bode plots
+==========
+
+.. code:: python
+	  
+   sys = tf([1, 0.5], [1, 5, 31, 55, 100]) # Define a transfer function
+   bode(sys, logspace(-5, 5, 500), dB=True, deg=False) # Sketch the Bode plots
+
+Here :code:`bode` sketches the Bode plots of the transfer function
+:code:`sys` in logarithmic scale for :math:`\omega\in[10^{-5},10^5]`. 
+
+.. figure:: ../figures/control/bp.png
+   :width: 70%
+   :alt: Bode plots
+   :align: center
