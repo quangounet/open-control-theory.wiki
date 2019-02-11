@@ -48,5 +48,5 @@ The output should look like this
   [-1.5+4.21307489j -1.5-4.21307489j -1.0+2.j -1.0-2.j]
   [-1.29900707+3.10442853j -1.29900707-3.10442853j -2.32128078+0.j 0.91929492+0.j]
 
-One can see that the polynomial :math:`P` has four roots:
-:math:`-1.299\pm 3.104j,\ -2.321,\ 0.919`.
+One can see that the polynomial P has four roots:
+-1.299 +- 3.104j, -2.321 +- 0.919.
