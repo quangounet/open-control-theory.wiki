@@ -25,7 +25,7 @@ Mac
 ---
 
 - Install the Anaconda distribution of Python 2.7 :
-  https://www.continuum.io/downloads
+  https://www.anaconda.com/distribution/
   
 - Next, install Python-control: open a terminal and type
    
@@ -44,7 +44,7 @@ Windows
 -------
 
 - Install the Anaconda distribution of Python 2.7 :
-  https://www.continuum.io/downloads
+  https://www.anaconda.com/distribution/
   
 - Next, install Python-control: open Anaconda Prompt (from Start Menu) and type 
    
