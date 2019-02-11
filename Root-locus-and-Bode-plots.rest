@@ -1,5 +1,5 @@
 Before starting, make sure to `load the required packages
-<control_install.html#loading-required-packages>`_.
+<Installing-Python-and-Python-control#loading-required-packages>`_.
 
 Root locus
 ==========
