@@ -17,11 +17,7 @@ command prompt
 
 The following figure should pop up
 
-.. figure:: ../figures/control/step_response.png
-   :width: 70%
-   :alt: Step response
-   :align: center
-   
+.. image:: magnetic-balls.jpg
 
    
 Step response (unstable system)
