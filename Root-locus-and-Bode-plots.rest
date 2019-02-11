@@ -16,7 +16,7 @@ command prompt
 
 Note that :code:`rlocus` sketches the root locus of the
 *unity-feedback* system whose forward transfer function is
-:math:`K`:code:`sys` for :math:`K\in[0,5000]` and 0.1 increment.
+K*sys for K varying in [0,5000] with 0.1 increment.
 
 
 .. image:: https://raw.githubusercontent.com/quangounet/open-control-theory/master/wiki-images/unity.png
@@ -37,6 +37,6 @@ Bode plots
    bode(sys, logspace(-5, 5, 500), dB=True, deg=False) # Sketch the Bode plots
 
 Here :code:`bode` sketches the Bode plots of the transfer function
-:code:`sys` in logarithmic scale for :math:`\omega\in[10^{-5},10^5]`. 
+:code:`sys` in logarithmic scale for omega varying in [10^{-5},10^5]. 
 
 .. image:: https://raw.githubusercontent.com/quangounet/open-control-theory/master/wiki-images/bp.png
