@@ -17,7 +17,7 @@ command prompt
 
 The following figure should pop up
 
-.. image:: ../wiki-images/step_response.png
+.. image:: ../master/wiki-images/step_response.png
 
    
 Step response (unstable system)
