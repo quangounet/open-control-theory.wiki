@@ -32,10 +32,7 @@ Step response (unstable system)
    plot(Tv, Cstep2) # Sketch the step response
 
 
-.. figure:: ../figures/control/step_response_u.png
-   :width: 70%
-   :alt: Step response unstable
-   :align: center
+.. image:: https://raw.githubusercontent.com/quangounet/open-control-theory/master/wiki-images/step_response_u.png
 
 
 Response to other types of input
