@@ -18,13 +18,14 @@ Note that :code:`rlocus` sketches the root locus of the
 *unity-feedback* system whose forward transfer function is
 K*sys for K varying in [0, 5000] with 0.1 increment.
 
+.. image:: https://raw.githubusercontent.com/quangounet/open-control-theory/master/wiki-images/unity.png
+
 Note also that, on some versions of :code:`python-control,` the syntax for :code:`rlocus` is
 
 .. code:: python
 
-   rlocus(sys, kvect = arange(0, 5000, 0.1)) # Sketch the root locus
+   rlocus(sys, kvect = arange(0, 5000, 0.1))
 
-.. image:: https://raw.githubusercontent.com/quangounet/open-control-theory/master/wiki-images/unity.png
 
 
 The following figure should pop up
